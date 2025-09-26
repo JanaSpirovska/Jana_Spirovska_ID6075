@@ -21,14 +21,14 @@ public class Main {
 //            System.out.println("Equal");
 //        }
 //
-  List<String> mylist = new ArrayList<>();
+  List<String> myList = new ArrayList<>();
   myList.add("First");
   myList.add("Second");
   myList.add("Third");
 
   List<String> secondList = new ArrayList<>();
   for (String elem : myList) {
-      secondList.add(elem.substring( 6);
+      secondList.add(elem.substring( 6));
     }
     System.out.println(secondList);
   }
