@@ -2,7 +2,12 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/Exercise1/Exercise1.iml" filepath="$PROJECT_DIR$/Exercise1/Exercise1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lecture2/E1/E1.iml" filepath="$PROJECT_DIR$/Lecture2/E1/E1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lecture2/E2/E2.iml" filepath="$PROJECT_DIR$/Lecture2/E2/E2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lecture2/E3/E3.iml" filepath="$PROJECT_DIR$/Lecture2/E3/E3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lecture2/E4/E4.iml" filepath="$PROJECT_DIR$/Lecture2/E4/E4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lecture2/E5/E5.iml" filepath="$PROJECT_DIR$/Lecture2/E5/E5.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lecture2/E6/E6.iml" filepath="$PROJECT_DIR$/Lecture2/E6/E6.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/Jana_Spirovska_ID6075.iml" filepath="$PROJECT_DIR$/.idea/Jana_Spirovska_ID6075.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture1/Lecture1.iml" filepath="$PROJECT_DIR$/Lecture1/Lecture1.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture2/Lecture2.iml" filepath="$PROJECT_DIR$/Lecture2/Lecture2.iml" />
