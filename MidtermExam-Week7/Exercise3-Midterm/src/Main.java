@@ -1,13 +1,17 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-void main() {
-    //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-    // to see how IntelliJ IDEA suggests fixing it.
-    IO.println(String.format("Hello and welcome!"));
+public class Main {
+    public static void main(String[] args) {
 
-    for (int i = 1; i <= 5; i++) {
-        //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-        // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-        IO.println("i = " + i);
+       Student student1 = new Student("Jana Spirovska", 6075, "Comp Sci");
+       Student student2 = new Student("Jane Doe", 6321, "Business");
+       Staff staff1 = new Staff("Robert Smith", 3421, "IT");
+       Staff staff2 = new Staff("John Smith", 3422, "IT");
+
+        Person[] personArray = {student1,student2, staff1, staff2};
+
+        System.out.println("All people: ");
+        for(Person person : personArray){
+            person.displayDetails();
+            System.out.println();
+        }
     }
 }
