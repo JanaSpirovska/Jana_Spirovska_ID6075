@@ -2,6 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/Lecture12/AskEventSourceDemo/AskEventSourceDemo.iml" filepath="$PROJECT_DIR$/Lecture12/AskEventSourceDemo/AskEventSourceDemo.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture3/Assignment1Lecture3/Assignment1Lecture3.iml" filepath="$PROJECT_DIR$/Lecture3/Assignment1Lecture3/Assignment1Lecture3.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture3/Assignment2Lecture3/Assignment2Lecture3.iml" filepath="$PROJECT_DIR$/Lecture3/Assignment2Lecture3/Assignment2Lecture3.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture3/Assignment3Lecture3/Assignment3Lecture3.iml" filepath="$PROJECT_DIR$/Lecture3/Assignment3Lecture3/Assignment3Lecture3.iml" />
@@ -19,7 +20,9 @@
       <module fileurl="file://$PROJECT_DIR$/MidtermExam-Week7/Exercise1-Midterm/Exercise1-Midterm.iml" filepath="$PROJECT_DIR$/MidtermExam-Week7/Exercise1-Midterm/Exercise1-Midterm.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture4/Exercise1Lecture4/Exercise1Lecture4.iml" filepath="$PROJECT_DIR$/Lecture4/Exercise1Lecture4/Exercise1Lecture4.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture9/Exercise1_ExampleSerialisation/Exercise1_ExampleSerialisation.iml" filepath="$PROJECT_DIR$/Lecture9/Exercise1_ExampleSerialisation/Exercise1_ExampleSerialisation.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lecture12/Exercise1_SimpleGUI/Exercise1_SimpleGUI.iml" filepath="$PROJECT_DIR$/Lecture12/Exercise1_SimpleGUI/Exercise1_SimpleGUI.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture10/Exercise2/Exercise2.iml" filepath="$PROJECT_DIR$/Lecture10/Exercise2/Exercise2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lecture12/Exercise2-AdvancedSwing/Exercise2-AdvancedSwing.iml" filepath="$PROJECT_DIR$/Lecture12/Exercise2-AdvancedSwing/Exercise2-AdvancedSwing.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture11/Exercise2-Lecture11/Exercise2-Lecture11.iml" filepath="$PROJECT_DIR$/Lecture11/Exercise2-Lecture11/Exercise2-Lecture11.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture9/Exercise2-Lecture9/Exercise2-Lecture9.iml" filepath="$PROJECT_DIR$/Lecture9/Exercise2-Lecture9/Exercise2-Lecture9.iml" />
       <module fileurl="file://$PROJECT_DIR$/MidtermExam-Week7/Exercise2-Midterm/Exercise2-Midterm.iml" filepath="$PROJECT_DIR$/MidtermExam-Week7/Exercise2-Midterm/Exercise2-Midterm.iml" />
@@ -33,10 +36,13 @@
       <module fileurl="file://$PROJECT_DIR$/Lecture9/Exercise4-Lecture9SerialisationInheritance/Exercise4-Lecture9SerialisationInheritance.iml" filepath="$PROJECT_DIR$/Lecture9/Exercise4-Lecture9SerialisationInheritance/Exercise4-Lecture9SerialisationInheritance.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture4/Exercise4Lecture4/Exercise4Lecture4.iml" filepath="$PROJECT_DIR$/Lecture4/Exercise4Lecture4/Exercise4Lecture4.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture4/Exercise5Lecture4/Exercise5Lecture4.iml" filepath="$PROJECT_DIR$/Lecture4/Exercise5Lecture4/Exercise5Lecture4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lecture12/Graphical/Graphical.iml" filepath="$PROJECT_DIR$/Lecture12/Graphical/Graphical.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lecture12/InnerClassListenerDemo/InnerClassListenerDemo.iml" filepath="$PROJECT_DIR$/Lecture12/InnerClassListenerDemo/InnerClassListenerDemo.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/Jana_Spirovska_ID6075.iml" filepath="$PROJECT_DIR$/.idea/Jana_Spirovska_ID6075.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture1/Lecture1.iml" filepath="$PROJECT_DIR$/Lecture1/Lecture1.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture10/Lecture10.iml" filepath="$PROJECT_DIR$/Lecture10/Lecture10.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture11/Lecture11.iml" filepath="$PROJECT_DIR$/Lecture11/Lecture11.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lecture12/Lecture12.iml" filepath="$PROJECT_DIR$/Lecture12/Lecture12.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture2/Lecture2.iml" filepath="$PROJECT_DIR$/Lecture2/Lecture2.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture3/Lecture3.iml" filepath="$PROJECT_DIR$/Lecture3/Lecture3.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture4/Lecture4.iml" filepath="$PROJECT_DIR$/Lecture4/Lecture4.iml" />
