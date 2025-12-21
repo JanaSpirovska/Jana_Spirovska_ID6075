@@ -36,7 +36,7 @@ public class SwingDemo extends JFrame implements ActionListener {
         JScrollPane scrollPane = new JScrollPane(textArea);
         add(scrollPane, BorderLayout.CENTER);
 
-        JPanel bottomPanel = new JPanel(new FlowLayout());  // Fixed spelling here
+        JPanel bottomPanel = new JPanel(new FlowLayout());  
         JPanel buttonPanel = new JPanel(new FlowLayout());
         buttonPanel.add(startButton);
         buttonPanel.add(resetButton);
@@ -58,7 +58,7 @@ public class SwingDemo extends JFrame implements ActionListener {
     public void actionPerformed(ActionEvent e) {
         if (e.getSource() == startButton) {
             String name = textField.getText().trim();
-            String ageText = ageField.getText().trim();  // Fix to use ageField
+            String ageText = ageField.getText().trim();  
 
             if (name.length() < 2) {
                 textArea.setText("Error: Name should contain more than two characters.");
@@ -72,7 +72,7 @@ public class SwingDemo extends JFrame implements ActionListener {
                     throw new NumberFormatException();
                 }
                 if (!name.trim().isEmpty()) {
-                    textArea.setText("");  // Clear previous output before appending new text
+                    textArea.setText("");  
                     textArea.append("Hello " + name + "\n");
                     textArea.append("This is a simple Java GUI application.\n");
                     textArea.append("You are " + age + " years old.\n");
