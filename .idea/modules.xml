@@ -18,6 +18,7 @@
       <module fileurl="file://$PROJECT_DIR$/Lecture10/Exercise1/Exercise1.iml" filepath="$PROJECT_DIR$/Lecture10/Exercise1/Exercise1.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture11/Exercise1-Lecture11/Exercise1-Lecture11.iml" filepath="$PROJECT_DIR$/Lecture11/Exercise1-Lecture11/Exercise1-Lecture11.iml" />
       <module fileurl="file://$PROJECT_DIR$/MidtermExam-Week7/Exercise1-Midterm/Exercise1-Midterm.iml" filepath="$PROJECT_DIR$/MidtermExam-Week7/Exercise1-Midterm/Exercise1-Midterm.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lecture13/Exercise1-TrialFinalExam/Exercise1-TrialFinalExam.iml" filepath="$PROJECT_DIR$/Lecture13/Exercise1-TrialFinalExam/Exercise1-TrialFinalExam.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture4/Exercise1Lecture4/Exercise1Lecture4.iml" filepath="$PROJECT_DIR$/Lecture4/Exercise1Lecture4/Exercise1Lecture4.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture9/Exercise1_ExampleSerialisation/Exercise1_ExampleSerialisation.iml" filepath="$PROJECT_DIR$/Lecture9/Exercise1_ExampleSerialisation/Exercise1_ExampleSerialisation.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture12/Exercise1_SimpleGUI/Exercise1_SimpleGUI.iml" filepath="$PROJECT_DIR$/Lecture12/Exercise1_SimpleGUI/Exercise1_SimpleGUI.iml" />
@@ -26,6 +27,7 @@
       <module fileurl="file://$PROJECT_DIR$/Lecture11/Exercise2-Lecture11/Exercise2-Lecture11.iml" filepath="$PROJECT_DIR$/Lecture11/Exercise2-Lecture11/Exercise2-Lecture11.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture9/Exercise2-Lecture9/Exercise2-Lecture9.iml" filepath="$PROJECT_DIR$/Lecture9/Exercise2-Lecture9/Exercise2-Lecture9.iml" />
       <module fileurl="file://$PROJECT_DIR$/MidtermExam-Week7/Exercise2-Midterm/Exercise2-Midterm.iml" filepath="$PROJECT_DIR$/MidtermExam-Week7/Exercise2-Midterm/Exercise2-Midterm.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lecture13/Exercise2-TrialFinalExam/Exercise2-TrialFinalExam.iml" filepath="$PROJECT_DIR$/Lecture13/Exercise2-TrialFinalExam/Exercise2-TrialFinalExam.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture4/Exercise2Lecture4/Exercise2Lecture4.iml" filepath="$PROJECT_DIR$/Lecture4/Exercise2Lecture4/Exercise2Lecture4.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture10/Exercise3/Exercise3.iml" filepath="$PROJECT_DIR$/Lecture10/Exercise3/Exercise3.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture11/Exercise3-Lecture11/Exercise3-Lecture11.iml" filepath="$PROJECT_DIR$/Lecture11/Exercise3-Lecture11/Exercise3-Lecture11.iml" />
@@ -43,6 +45,7 @@
       <module fileurl="file://$PROJECT_DIR$/Lecture10/Lecture10.iml" filepath="$PROJECT_DIR$/Lecture10/Lecture10.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture11/Lecture11.iml" filepath="$PROJECT_DIR$/Lecture11/Lecture11.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture12/Lecture12.iml" filepath="$PROJECT_DIR$/Lecture12/Lecture12.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lecture13/Lecture13.iml" filepath="$PROJECT_DIR$/Lecture13/Lecture13.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture2/Lecture2.iml" filepath="$PROJECT_DIR$/Lecture2/Lecture2.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture3/Lecture3.iml" filepath="$PROJECT_DIR$/Lecture3/Lecture3.iml" />
       <module fileurl="file://$PROJECT_DIR$/Lecture4/Lecture4.iml" filepath="$PROJECT_DIR$/Lecture4/Lecture4.iml" />
